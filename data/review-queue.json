@@ -1,0 +1,729 @@
+{
+  "generatedAt": "2026-12-01T01:21:21.982Z",
+  "runId": "2026-12-01-564b4c8b",
+  "items": [
+    {
+      "id": "52915e1f2d954af0",
+      "fingerprint": "shad|canada shad|shad.ca",
+      "url": "https://shad.ca/",
+      "domain": "shad.ca",
+      "contentHash": "afcb1010864536b5b59e5edb80890bee61b10c5ed636c983bcb8bfa81ee2bda5",
+      "fetchedAt": "2026-12-01T01:16:50.197Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": "https://shad.ca/",
+        "category": "Summer program",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "Open to high school students across Canada.",
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": "Various post-secondary campuses across Canada",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Only the year 2027 is mentioned; no specific application or program dates are provided."
+        ],
+        "organization": "Shad Canada",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Shad is a summer program where high‑school students attend a university campus for an immersive STEAM and entrepreneurship experience, working on projects, networking with peers and mentors, and may receive financial support.",
+        "title": "Shad"
+      },
+      "confidence": {
+        "score": 57,
+        "band": "medium",
+        "siteConfidence": "unposted",
+        "signals": {
+          "noDates": -12,
+          "completeness": 14,
+          "pageOk": 5,
+          "applyLinkOk": 8
+        }
+      },
+      "changes": [],
+      "disposition": "needs-review",
+      "reasons": ["New listing (confidence 57/100, medium).", "Found via catalogue re-crawl."],
+      "title": "Shad",
+      "organization": "Shad Canada"
+    },
+    {
+      "id": "3dafe785bc5f39f5",
+      "fingerprint": "canadian competition computing|cemc waterloo|uwaterloo.ca",
+      "url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "domain": "uwaterloo.ca",
+      "contentHash": "5bbff64cce1f60519bd61935a20c8ad0b1a92b9d8ae69c19c9f1611f8694105d",
+      "fetchedAt": "2026-12-01T01:18:06.304Z",
+      "extracted": {
+        "app_deadline": {
+          "caveat": "School ordering deadline, not an individual student application",
+          "evidence": "labelled",
+          "quote": "Ordering deadline: Thursday, February 11, 2027",
+          "value": "2027-02-11"
+        },
+        "app_open_date": null,
+        "application_link": "https://cemc.uwaterloo.ca/contests/computing.html",
+        "category": "Programming competition",
+        "cost_note": null,
+        "cost_type": "Free",
+        "eligibility": "Any secondary‑school student (including those outside Canada) may register; participants may choose Junior or Senior level regardless of grade.",
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": "Written in school",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Start date varies by region (Feb 17 or Feb 18, 2027); not captured as a single date.",
+          "Ordering deadline is for schools to order contest materials, not a personal application deadline."
+        ],
+        "organization": "CEMC, University of Waterloo",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students take a three‑hour, five‑question programming contest at their school, writing code online in languages such as C, C++, Python or Java.",
+        "title": "Canadian Computing Competition"
+      },
+      "confidence": {
+        "score": 85,
+        "band": "high",
+        "siteConfidence": "confirmed",
+        "signals": {
+          "dateEvidence": 14,
+          "completeness": 16,
+          "pageOk": 5,
+          "applyLinkOk": 8
+        }
+      },
+      "matchedProgramId": "canadian-computing-competition-ccc",
+      "changes": [
+        {
+          "field": "title",
+          "before": "Canadian Computing Competition (CCC)",
+          "after": "Canadian Computing Competition",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Programming competition",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "app_deadline",
+          "before": "2027-01-20",
+          "after": "2027-02-11",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Small school-set registration fee",
+          "after": "Free",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "location_type",
+          "before": "Written at your school",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "location_note",
+          "before": "Ontario-wide",
+          "after": "Written in school",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "application_link",
+          "before": "https://www.cemc.uwaterloo.ca/contests/computing.html",
+          "after": "https://cemc.uwaterloo.ca/contests/computing.html",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "summary",
+          "before": "National programming contest and the entry point to Canada's IOI team.",
+          "after": "Students take a three‑hour, five‑question programming contest at their school, writing code online in languages such as C, C++, Python or Java.",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "eligibility",
+          "before": "Any secondary school student. Your school must register you as a contest centre.",
+          "after": "Any secondary‑school student (including those outside Canada) may register; participants may choose Junior or Senior level regardless of grade.",
+          "evidence": "n/a",
+          "autoApplicable": true
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Looks like an existing listing under a different name.",
+        "Found via catalogue re-crawl.",
+        "Possible duplicate of \"Canadian Computing Competition (CCC)\" — title 100% similar, same domain."
+      ],
+      "title": "Canadian Computing Competition",
+      "organization": "CEMC, University of Waterloo"
+    },
+    {
+      "id": "eda285ee41b7f7db",
+      "fingerprint": "contest euclid|cemc|uwaterloo.ca",
+      "url": "https://cemc.uwaterloo.ca/contests/euclid",
+      "domain": "uwaterloo.ca",
+      "contentHash": "4d1717d091b2eec1dd0da4ee40e4b35175dc5774de5c3eed2b71303ef99ae8ca",
+      "fetchedAt": "2026-12-01T01:18:12.145Z",
+      "extracted": {
+        "app_deadline": {
+          "caveat": "School ordering deadline, not an individual student application",
+          "evidence": "labelled",
+          "quote": "Ordering deadline: Thursday, March 11, 2027",
+          "value": "2027-03-11"
+        },
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Mathematics contest",
+        "cost_note": "$18.00 per participant (plus processing and shipping fees)",
+        "cost_type": "Paid",
+        "eligibility": "Open to senior secondary (grade 12) or CÉGEP students; motivated younger students may also enter. To be an official participant, students must be born on or after Jan 1 2008 and reside in Canada (or be in Canada for Canadian schools).",
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": "Administered in schools; participants write individually on paper",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Grade eligibility not strictly limited; page mentions final‑year students but also welcomes lower grades.",
+          "Two contest dates are listed; start date uses the North and South America date."
+        ],
+        "organization": "CEMC",
+        "program_end_date": null,
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "labelled",
+          "quote": "North and South America: Tuesday, April 6, 2027",
+          "value": "2027-04-06"
+        },
+        "required_documents": ["Student Information Form"],
+        "rolling": false,
+        "summary": "The Euclid Contest is a timed, written mathematics competition for senior secondary school students. Participants solve 10 short‑answer and full‑solution problems during a 2.5‑hour exam administered at their school.",
+        "title": "Euclid Contest"
+      },
+      "confidence": {
+        "score": 77,
+        "band": "medium",
+        "siteConfidence": "confirmed",
+        "signals": {
+          "dateEvidence": 16,
+          "completeness": 14,
+          "pageOk": 5
+        }
+      },
+      "matchedProgramId": "euclid-mathematics-contest",
+      "changes": [
+        {
+          "field": "title",
+          "before": "Euclid Mathematics Contest",
+          "after": "Euclid Contest",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "organization",
+          "before": "CEMC, University of Waterloo",
+          "after": "CEMC",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Mathematics contest",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "app_deadline",
+          "before": "2027-03-25",
+          "after": "2027-03-11",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2027-04-06",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Registration fee set by your school",
+          "after": "$18.00 per participant (plus processing and shipping fees)",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "Written at your school",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Ontario-wide",
+          "after": "Administered in schools; participants write individually on paper",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "Senior math contest used in Waterloo admission and scholarship decisions.",
+          "after": "The Euclid Contest is a timed, written mathematics competition for senior secondary school students. Participants solve 10 short‑answer and full‑solution problems during a 2.5‑hour exam administered at their school.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Primarily Grade 12, open to any student who has covered the material.",
+          "after": "Open to senior secondary (grade 12) or CÉGEP students; motivated younger students may also enter. To be an official participant, students must be born on or after Jan 1 2008 and reside in Canada (or be in Canada for Canadian schools).",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Looks like an existing listing under a different name.",
+        "Found via catalogue re-crawl.",
+        "Possible duplicate of \"Euclid Mathematics Contest\" — title 100% similar, same domain."
+      ],
+      "title": "Euclid Contest",
+      "organization": "CEMC"
+    },
+    {
+      "id": "4e1be2f5b1d4c23f",
+      "fingerprint": "canada fair science wide|canada science youth|youthscience.ca",
+      "url": "https://youthscience.ca/science-fairs/cwsf",
+      "domain": "youthscience.ca",
+      "contentHash": "5d9c74b551c06af39ef1135eb25f4b0e79c62661ac5fed9ab9025cf882b1eb0b",
+      "fetchedAt": "2026-12-01T01:18:48.242Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Science fair",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "Students from grades 7 through 12 who are winners of their respective regional STEM fairs.",
+        "essay_prompts": [],
+        "grade_levels": [9, 10, 11, 12],
+        "location_note": "University of New Brunswick, Fredericton",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Program dates refer to the 2025 fair (June 1-6, 2025), which is past; current fair dates not provided.",
+          "All four grades listed — confirm the page really says 9-12 rather than being silent."
+        ],
+        "organization": "Youth Science Canada",
+        "program_end_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "June 1 to 6, 2025",
+          "value": "2025-06-06"
+        },
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "June 1 to 6, 2025",
+          "value": "2025-06-01"
+        },
+        "required_documents": [],
+        "rolling": false,
+        "summary": "The Canada-Wide Science Fair brings together student finalists from regional STEM fairs to showcase their projects and compete for awards.",
+        "title": "Canada-Wide Science Fair"
+      },
+      "confidence": {
+        "score": 72,
+        "band": "medium",
+        "siteConfidence": "unposted",
+        "signals": {
+          "dateEvidence": 11,
+          "completeness": 14,
+          "pageOk": 5
+        }
+      },
+      "matchedProgramId": "canada-wide-science-fair",
+      "changes": [
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Science fair",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2025-06-01",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_end_date",
+          "before": null,
+          "after": "2025-06-06",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Free for finalists; regional fair entry may have a small fee",
+          "after": "Unknown",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Rotating host city",
+          "after": "University of New Brunswick, Fredericton",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "National science fair reached by winning your regional fair first.",
+          "after": "The Canada-Wide Science Fair brings together student finalists from regional STEM fairs to showcase their projects and compete for awards.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Students aged 12–20 who place at an affiliated regional fair.",
+          "after": "Students from grades 7 through 12 who are winners of their respective regional STEM fairs.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Date change detected — program_start_date: null → 2025-06-01; program_end_date: null → 2025-06-06. Dates never auto-publish.",
+        "Changes needing review: category, cost_type, location_type, location_note, summary, eligibility.",
+        "Confidence 72/100.",
+        "Found via catalogue re-crawl."
+      ],
+      "title": "Canada-Wide Science Fair",
+      "organization": "Youth Science Canada"
+    },
+    {
+      "id": "ff1fb919d01c7e9b",
+      "fingerprint": "quantum young|computing for quantum waterloo|uwaterloo.ca",
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/outreach/qsys",
+      "domain": "uwaterloo.ca",
+      "contentHash": "41da3aa965d103ff7d8645eb04be2ee10dd6577f1a182fc7bdefd9ee0af3ed68",
+      "fetchedAt": "2026-12-01T01:19:14.816Z",
+      "extracted": {
+        "app_deadline": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "Applications are open now and close Sunday, May 2, 2027.",
+          "value": "2027-05-02"
+        },
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Quantum enrichment program",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "Virtual sessions are open to high‑school students enrolled in a Canadian high school, or Canadian citizens and permanent residents studying abroad. Recommended for students in Grade 11 or 12, with strong Grade 10 applicants considered. In‑person lab day is limited to students within about a two‑hour drive of Waterloo.",
+        "essay_prompts": [],
+        "grade_levels": [10, 11, 12],
+        "location_note": "Online virtual sessions; optional in‑person lab day in Waterloo on August 16, 2027",
+        "location_type": "Hybrid",
+        "not_a_program": false,
+        "notes": [
+          "Application open date not specified; left as null.",
+          "Cost not mentioned on the page, marked as Unknown.",
+          "Optional in‑person lab day on August 16, 2027 is outside the main program date range."
+        ],
+        "organization": "Institute for Quantum Computing, University of Waterloo",
+        "program_end_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "QSYS 2027 is scheduled to take place online from August 3 to 12, 2027",
+          "value": "2027-08-12"
+        },
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "QSYS 2027 is scheduled to take place online from August 3 to 12, 2027",
+          "value": "2027-08-03"
+        },
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students attend online lectures, group discussions and problem‑solving sessions that introduce quantum physics concepts such as superposition, entanglement and quantum computing, and can join an optional in‑person lab day in Waterloo.",
+        "title": "Quantum School for Young Students"
+      },
+      "confidence": {
+        "score": 69,
+        "band": "medium",
+        "siteConfidence": "estimated",
+        "signals": {
+          "dateEvidence": 14,
+          "completeness": 14,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "matchedProgramId": "quantum-school-for-young-students-qsys",
+      "changes": [
+        {
+          "field": "title",
+          "before": "Quantum School for Young Students (QSYS)",
+          "after": "Quantum School for Young Students",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Quantum enrichment program",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "grade_levels",
+          "before": [11, 12],
+          "after": [10, 11, 12],
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "app_deadline",
+          "before": "2027-03-15",
+          "after": "2027-05-02",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2027-08-03",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_end_date",
+          "before": null,
+          "after": "2027-08-12",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Tuition plus residence, with financial assistance available",
+          "after": "Unknown",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person, residential",
+          "after": "Hybrid",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Waterloo",
+          "after": "Online virtual sessions; optional in‑person lab day in Waterloo on August 16, 2027",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "Intensive introduction to quantum information science.",
+          "after": "Students attend online lectures, group discussions and problem‑solving sessions that introduce quantum physics concepts such as superposition, entanglement and quantum computing, and can join an optional in‑person lab day in Waterloo.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Students entering their final year of high school, selected by application.",
+          "after": "Virtual sessions are open to high‑school students enrolled in a Canadian high school, or Canadian citizens and permanent residents studying abroad. Recommended for students in Grade 11 or 12, with strong Grade 10 applicants considered. In‑person lab day is limited to students within about a two‑hour drive of Waterloo.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Looks like an existing listing under a different name.",
+        "Found via catalogue re-crawl.",
+        "Possible duplicate of \"Quantum School for Young Students (QSYS)\" — title 100% similar, same domain."
+      ],
+      "title": "Quantum School for Young Students",
+      "organization": "Institute for Quantum Computing, University of Waterloo"
+    },
+    {
+      "id": "d22f56b91d43b8fe",
+      "fingerprint": "challenge technovation|technovation|technovation.org",
+      "url": "https://technovation.org/",
+      "domain": "technovation.org",
+      "contentHash": "bdefe1f3c9150e5161a0299d85fcf43c3a79a0e3bd485721f44dd26fcceaf293",
+      "fetchedAt": "2026-12-01T01:20:09.363Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Innovation competition",
+        "cost_note": "Technovation is free for every builder who joins",
+        "cost_type": "Free",
+        "eligibility": null,
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": null,
+        "location_type": "Unknown",
+        "not_a_program": false,
+        "notes": [
+          "No application deadline or dates provided on page.",
+          "No grade level restrictions stated; grade_levels left empty.",
+          "Location not specified; set to Unknown.",
+          "No explicit application link URL found."
+        ],
+        "organization": "Technovation",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students join the Technovation Challenge to learn AI fluency, critical thinking, and entrepreneurial judgment by building a solution, receiving mentorship, and pitching their project.",
+        "title": "Technovation Challenge"
+      },
+      "confidence": {
+        "score": 39,
+        "band": "low",
+        "siteConfidence": "unposted",
+        "signals": {
+          "noDates": -12,
+          "completeness": 10,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "changes": [],
+      "disposition": "needs-review",
+      "reasons": ["New listing (confidence 39/100, low).", "Found via catalogue re-crawl."],
+      "title": "Technovation Challenge",
+      "organization": "Technovation"
+    },
+    {
+      "id": "4d7d19ac8647b84b",
+      "fingerprint": "eng girl go|engineering in network ontario women|onwie.ca",
+      "url": "https://onwie.ca/programs/go-eng-girl",
+      "domain": "onwie.ca",
+      "contentHash": "f1dceb17a7e449a54915a91203cc89b9400979a3ffb6539e6d031403140da5e4",
+      "fetchedAt": "2026-12-01T01:20:17.821Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Engineering outreach event",
+        "cost_note": "Free",
+        "cost_type": "Free",
+        "eligibility": "Girls and non-binary youth in grades 7-10",
+        "essay_prompts": [],
+        "grade_levels": [9, 10],
+        "location_note": "Various host universities across Canada",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Multiple event dates at different universities; no single program start/end date.",
+          "No application deadline or registration link provided on the page.",
+          "Grade eligibility includes grades 7‑10; only grades 9‑10 apply to high school students."
+        ],
+        "organization": "Ontario Network of Women in Engineering",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Go ENG Girl is a free, one‑day event where girls and non‑binary youth in grades 7‑10 can visit university campuses across Canada to try hands‑on engineering activities and meet engineers.",
+        "title": "Go ENG Girl"
+      },
+      "confidence": {
+        "score": 45,
+        "band": "low",
+        "siteConfidence": "unposted",
+        "signals": {
+          "noDates": -12,
+          "completeness": 16,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "matchedProgramId": "go-eng-girl",
+      "changes": [
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Engineering outreach event",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "grade_levels",
+          "before": [9, 10, 11, 12],
+          "after": [9, 10],
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person, one day",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Ontario universities",
+          "after": "Various host universities across Canada",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "One-day campus engineering event hosted across Ontario universities.",
+          "after": "Go ENG Girl is a free, one‑day event where girls and non‑binary youth in grades 7‑10 can visit university campuses across Canada to try hands‑on engineering activities and meet engineers.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Girls and gender-diverse students in Grades 7–12, with a parent or guardian.",
+          "after": "Girls and non-binary youth in grades 7-10",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Changes needing review: category, grade_levels, location_type, location_note, summary, eligibility.",
+        "Confidence 45/100.",
+        "Found via catalogue re-crawl."
+      ],
+      "title": "Go ENG Girl",
+      "organization": "Ontario Network of Women in Engineering"
+    }
+  ]
+}
