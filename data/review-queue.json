@@ -1,0 +1,566 @@
+{
+  "generatedAt": "2026-12-08T01:30:05.625Z",
+  "runId": "2026-12-08-4fffcb81",
+  "items": [
+    {
+      "id": "52915e1f2d954af0",
+      "fingerprint": "shad|canada shad|shad.ca",
+      "url": "https://shad.ca/",
+      "domain": "shad.ca",
+      "contentHash": "030804926c240f90525b36e3e3094406d0851c861235143008207f984da67648",
+      "fetchedAt": "2026-12-08T01:26:15.154Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Summer STEAM program",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "High school students",
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": "Various post-secondary campuses across Canada",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "No specific application deadline, open/close dates, or program start/end dates are provided on the page.",
+          "Eligibility is only broadly stated as \"high school students\"; no grade or age restrictions are listed.",
+          "Cost information is not specified; the page mentions fee assistance but does not state a program fee."
+        ],
+        "organization": "Shad Canada",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students attend an immersive summer program on university campuses where they work on STEAM and entrepreneurship projects, collaborate with peers from across Canada, and receive mentorship and networking opportunities.",
+        "title": "Shad"
+      },
+      "confidence": {
+        "score": 41,
+        "band": "low",
+        "siteConfidence": "unposted",
+        "signals": {
+          "noDates": -12,
+          "completeness": 12,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "changes": [],
+      "disposition": "needs-review",
+      "reasons": ["New listing (confidence 41/100, low).", "Found via catalogue re-crawl."],
+      "title": "Shad",
+      "organization": "Shad Canada"
+    },
+    {
+      "id": "3dafe785bc5f39f5",
+      "fingerprint": "canadian competition computing|cemc waterloo|uwaterloo.ca",
+      "url": "https://cemc.uwaterloo.ca/contests/ccc",
+      "domain": "uwaterloo.ca",
+      "contentHash": "5bbff64cce1f60519bd61935a20c8ad0b1a92b9d8ae69c19c9f1611f8694105d",
+      "fetchedAt": "2026-12-08T01:27:28.065Z",
+      "extracted": {
+        "app_deadline": {
+          "caveat": "School ordering deadline, not an individual student application",
+          "evidence": "labelled",
+          "quote": "Ordering deadline: Thursday, February 11, 2027",
+          "value": "2027-02-11"
+        },
+        "app_open_date": null,
+        "application_link": "https://cemc.uwaterloo.ca/contests/computing.html",
+        "category": "Programming competition",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "Open to any secondary school student; participants may choose Junior or Senior level regardless of grade.",
+        "essay_prompts": [],
+        "grade_levels": [],
+        "location_note": "At participant's school using the CCC Online Grader",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Multiple contest dates (Feb 17 for NA, Feb 18 for other regions).",
+          "Cost not specified for participants."
+        ],
+        "organization": "CEMC, University of Waterloo",
+        "program_end_date": null,
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "labelled",
+          "quote": "North and South America: Wednesday, February 17, 2027",
+          "value": "2027-02-17"
+        },
+        "required_documents": [],
+        "rolling": false,
+        "summary": "The Canadian Computing Competition is a timed, online programming contest that high school students take at their school, solving five algorithmic problems in three hours.",
+        "title": "Canadian Computing Competition"
+      },
+      "confidence": {
+        "score": 85,
+        "band": "high",
+        "siteConfidence": "confirmed",
+        "signals": {
+          "dateEvidence": 16,
+          "completeness": 14,
+          "pageOk": 5,
+          "applyLinkOk": 8
+        }
+      },
+      "matchedProgramId": "canadian-computing-competition-ccc",
+      "changes": [
+        {
+          "field": "title",
+          "before": "Canadian Computing Competition (CCC)",
+          "after": "Canadian Computing Competition",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Programming competition",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "app_deadline",
+          "before": "2027-01-20",
+          "after": "2027-02-11",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2027-02-17",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Small school-set registration fee",
+          "after": "Unknown",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "location_type",
+          "before": "Written at your school",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "location_note",
+          "before": "Ontario-wide",
+          "after": "At participant's school using the CCC Online Grader",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "application_link",
+          "before": "https://www.cemc.uwaterloo.ca/contests/computing.html",
+          "after": "https://cemc.uwaterloo.ca/contests/computing.html",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "summary",
+          "before": "National programming contest and the entry point to Canada's IOI team.",
+          "after": "The Canadian Computing Competition is a timed, online programming contest that high school students take at their school, solving five algorithmic problems in three hours.",
+          "evidence": "n/a",
+          "autoApplicable": true
+        },
+        {
+          "field": "eligibility",
+          "before": "Any secondary school student. Your school must register you as a contest centre.",
+          "after": "Open to any secondary school student; participants may choose Junior or Senior level regardless of grade.",
+          "evidence": "n/a",
+          "autoApplicable": true
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Looks like an existing listing under a different name.",
+        "Found via catalogue re-crawl.",
+        "Possible duplicate of \"Canadian Computing Competition (CCC)\" — title 100% similar, same domain."
+      ],
+      "title": "Canadian Computing Competition",
+      "organization": "CEMC, University of Waterloo"
+    },
+    {
+      "id": "4e1be2f5b1d4c23f",
+      "fingerprint": "canada fair science wide|canada science youth|youthscience.ca",
+      "url": "https://youthscience.ca/science-fairs/cwsf",
+      "domain": "youthscience.ca",
+      "contentHash": "5d9c74b551c06af39ef1135eb25f4b0e79c62661ac5fed9ab9025cf882b1eb0b",
+      "fetchedAt": "2026-12-08T01:28:06.183Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Science fair",
+        "cost_note": null,
+        "cost_type": "Unknown",
+        "eligibility": "students from grades 7 through 12, winners of their respective regional STEM fairs",
+        "essay_prompts": [],
+        "grade_levels": [9, 10, 11, 12],
+        "location_note": "University of New Brunswick, Fredericton, New Brunswick",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Program dates are for the 2025 fair; no current application dates are provided.",
+          "Grade levels 7‑8 are mentioned on the page but are outside the allowed range for this field.",
+          "All four grades listed — confirm the page really says 9-12 rather than being silent."
+        ],
+        "organization": "Youth Science Canada",
+        "program_end_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "June 1 to 6, 2025",
+          "value": "2025-06-06"
+        },
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "June 1 to 6, 2025",
+          "value": "2025-06-01"
+        },
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students present their STEM projects at the Canada‑Wide Science Fair, competing for awards and scholarships while showcasing their research to the public.",
+        "title": "Canada-Wide Science Fair"
+      },
+      "confidence": {
+        "score": 66,
+        "band": "medium",
+        "siteConfidence": "unposted",
+        "signals": {
+          "dateEvidence": 11,
+          "completeness": 14,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "matchedProgramId": "canada-wide-science-fair",
+      "changes": [
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Science fair",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2025-06-01",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_end_date",
+          "before": null,
+          "after": "2025-06-06",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Free for finalists; regional fair entry may have a small fee",
+          "after": "Unknown",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Rotating host city",
+          "after": "University of New Brunswick, Fredericton, New Brunswick",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "National science fair reached by winning your regional fair first.",
+          "after": "Students present their STEM projects at the Canada‑Wide Science Fair, competing for awards and scholarships while showcasing their research to the public.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Students aged 12–20 who place at an affiliated regional fair.",
+          "after": "students from grades 7 through 12, winners of their respective regional STEM fairs",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Date change detected — program_start_date: null → 2025-06-01; program_end_date: null → 2025-06-06. Dates never auto-publish.",
+        "Changes needing review: category, cost_type, location_type, location_note, summary, eligibility.",
+        "Confidence 66/100.",
+        "Found via catalogue re-crawl."
+      ],
+      "title": "Canada-Wide Science Fair",
+      "organization": "Youth Science Canada"
+    },
+    {
+      "id": "ff1fb919d01c7e9b",
+      "fingerprint": "quantum young|computing for quantum waterloo|uwaterloo.ca",
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/outreach/qsys",
+      "domain": "uwaterloo.ca",
+      "contentHash": "41da3aa965d103ff7d8645eb04be2ee10dd6577f1a182fc7bdefd9ee0af3ed68",
+      "fetchedAt": "2026-12-08T01:28:34.150Z",
+      "extracted": {
+        "app_deadline": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "Applications are open now and close Sunday, May 2, 2027.",
+          "value": "2027-05-02"
+        },
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Quantum education program",
+        "cost_note": null,
+        "cost_type": "Free",
+        "eligibility": "The virtual sessions at QSYS are open to high-school students enrolled in a Canadian high school, or Canadian citizens and permanent residents studying abroad. QSYS is recommended for students currently in Grade 11 or 12, but strong applicants in Grade 10 will be considered. The in-person lab day is open to students within a reasonable (approximately two-hour maximum) driving distance of the University of Waterloo.",
+        "essay_prompts": [],
+        "grade_levels": [10, 11, 12],
+        "location_note": "Online sessions; optional in-person lab day in Waterloo",
+        "location_type": "Hybrid",
+        "not_a_program": false,
+        "notes": [
+          "No specific application open date provided; page says applications are open now.",
+          "Application link not provided in page text.",
+          "Optional in-person lab day on Aug 16, 2027; core online program runs Aug 3-12, 2027.",
+          "Cost not mentioned; assumed free but not confirmed."
+        ],
+        "organization": "Institute for Quantum Computing, University of Waterloo",
+        "program_end_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "QSYS 2027 is scheduled to take place online from August 3 to 12, 2027, with an optional in-person lab day for students from the Waterloo region on Monday, August 16, 2027.",
+          "value": "2027-08-16"
+        },
+        "program_start_date": {
+          "caveat": null,
+          "evidence": "prose",
+          "quote": "QSYS 2027 is scheduled to take place online from August 3 to 12, 2027, with an optional in-person lab day for students from the Waterloo region on Monday, August 16, 2027.",
+          "value": "2027-08-03"
+        },
+        "required_documents": [],
+        "rolling": false,
+        "summary": "Students attend a week‑long online program of expert lectures, discussions and problem‑solving on quantum topics, and may optionally join an in‑person lab day at the University of Waterloo.",
+        "title": "Quantum School for Young Students"
+      },
+      "confidence": {
+        "score": 71,
+        "band": "medium",
+        "siteConfidence": "estimated",
+        "signals": {
+          "dateEvidence": 14,
+          "completeness": 16,
+          "pageOk": 5,
+          "modelFlags": -6
+        }
+      },
+      "matchedProgramId": "quantum-school-for-young-students-qsys",
+      "changes": [
+        {
+          "field": "title",
+          "before": "Quantum School for Young Students (QSYS)",
+          "after": "Quantum School for Young Students",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Quantum education program",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "grade_levels",
+          "before": [11, 12],
+          "after": [10, 11, 12],
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "app_deadline",
+          "before": "2027-03-15",
+          "after": "2027-05-02",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_start_date",
+          "before": null,
+          "after": "2027-08-03",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "program_end_date",
+          "before": null,
+          "after": "2027-08-16",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Tuition plus residence, with financial assistance available",
+          "after": "Free",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person, residential",
+          "after": "Hybrid",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Waterloo",
+          "after": "Online sessions; optional in-person lab day in Waterloo",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "Intensive introduction to quantum information science.",
+          "after": "Students attend a week‑long online program of expert lectures, discussions and problem‑solving on quantum topics, and may optionally join an in‑person lab day at the University of Waterloo.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Students entering their final year of high school, selected by application.",
+          "after": "The virtual sessions at QSYS are open to high-school students enrolled in a Canadian high school, or Canadian citizens and permanent residents studying abroad. QSYS is recommended for students currently in Grade 11 or 12, but strong applicants in Grade 10 will be considered. The in-person lab day is open to students within a reasonable (approximately two-hour maximum) driving distance of the University of Waterloo.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Looks like an existing listing under a different name.",
+        "Found via catalogue re-crawl.",
+        "Possible duplicate of \"Quantum School for Young Students (QSYS)\" — title 100% similar, same domain."
+      ],
+      "title": "Quantum School for Young Students",
+      "organization": "Institute for Quantum Computing, University of Waterloo"
+    },
+    {
+      "id": "4d7d19ac8647b84b",
+      "fingerprint": "eng girl go|engineering in network ontario women|onwie.ca",
+      "url": "https://onwie.ca/programs/go-eng-girl",
+      "domain": "onwie.ca",
+      "contentHash": "f1dceb17a7e449a54915a91203cc89b9400979a3ffb6539e6d031403140da5e4",
+      "fetchedAt": "2026-12-08T01:29:11.486Z",
+      "extracted": {
+        "app_deadline": null,
+        "app_open_date": null,
+        "application_link": null,
+        "category": "Engineering outreach",
+        "cost_note": "Free annual event",
+        "cost_type": "Free",
+        "eligibility": "Girls and non‑binary youth in grades 7‑10 are eligible to attend.",
+        "essay_prompts": [],
+        "grade_levels": [9, 10],
+        "location_note": "Various university campuses across Canada",
+        "location_type": "In-Person",
+        "not_a_program": false,
+        "notes": [
+          "Multiple event dates per host university; no single program start or end date provided.",
+          "No application deadline or opening date is listed on the page."
+        ],
+        "organization": "Ontario Network of Women in Engineering",
+        "program_end_date": null,
+        "program_start_date": null,
+        "required_documents": [],
+        "rolling": false,
+        "summary": "A free annual event where girls and non‑binary youth can attend hands‑on engineering activities and meet engineers at campuses of participating universities across Canada.",
+        "title": "Go ENG Girl"
+      },
+      "confidence": {
+        "score": 51,
+        "band": "low",
+        "siteConfidence": "unposted",
+        "signals": {
+          "noDates": -12,
+          "completeness": 16,
+          "pageOk": 5
+        }
+      },
+      "matchedProgramId": "go-eng-girl",
+      "changes": [
+        {
+          "field": "category",
+          "before": "STEM",
+          "after": "Engineering outreach",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "grade_levels",
+          "before": [9, 10, 11, 12],
+          "after": [9, 10],
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "cost_type",
+          "before": "Free",
+          "after": "Free annual event",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_type",
+          "before": "In person, one day",
+          "after": "In-Person",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "location_note",
+          "before": "Ontario universities",
+          "after": "Various university campuses across Canada",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "summary",
+          "before": "One-day campus engineering event hosted across Ontario universities.",
+          "after": "A free annual event where girls and non‑binary youth can attend hands‑on engineering activities and meet engineers at campuses of participating universities across Canada.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        },
+        {
+          "field": "eligibility",
+          "before": "Girls and gender-diverse students in Grades 7–12, with a parent or guardian.",
+          "after": "Girls and non‑binary youth in grades 7‑10 are eligible to attend.",
+          "evidence": "n/a",
+          "autoApplicable": false
+        }
+      ],
+      "disposition": "needs-review",
+      "reasons": [
+        "Changes needing review: category, grade_levels, cost_type, location_type, location_note, summary, eligibility.",
+        "Confidence 51/100.",
+        "Found via catalogue re-crawl."
+      ],
+      "title": "Go ENG Girl",
+      "organization": "Ontario Network of Women in Engineering"
+    }
+  ]
+}
