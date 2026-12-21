@@ -1,0 +1,50 @@
+{
+  "https://shad.ca/": {
+    "contentHash": "cd89a5fc56e265c0459da2a19787800f8608e828904fce96a51e19f01f97bc8e",
+    "lastCrawled": "2026-12-21"
+  },
+  "https://cemc.uwaterloo.ca/contests/computing.html": {
+    "contentHash": "5bbff64cce1f60519bd61935a20c8ad0b1a92b9d8ae69c19c9f1611f8694105d",
+    "lastCrawled": "2026-12-21",
+    "programId": "canadian-computing-competition-ccc"
+  },
+  "https://cemc.uwaterloo.ca/contests/euclid.html": {
+    "contentHash": "4d1717d091b2eec1dd0da4ee40e4b35175dc5774de5c3eed2b71303ef99ae8ca",
+    "lastCrawled": "2026-12-21",
+    "programId": "euclid-mathematics-contest"
+  },
+  "https://youthscience.ca/science-fairs/cwsf": {
+    "contentHash": "5d9c74b551c06af39ef1135eb25f4b0e79c62661ac5fed9ab9025cf882b1eb0b",
+    "lastCrawled": "2026-12-21",
+    "programId": "canada-wide-science-fair"
+  },
+  "https://uwaterloo.ca/institute-for-quantum-computing/programs/qsys": {
+    "contentHash": "41da3aa965d103ff7d8645eb04be2ee10dd6577f1a182fc7bdefd9ee0af3ed68",
+    "lastCrawled": "2026-12-21",
+    "programId": "quantum-school-for-young-students-qsys"
+  },
+  "https://roboticseducation.org/": {
+    "contentHash": "185d4b316b6822de0832095ed6425d7a259291d99d253dc086c6304a390613b6",
+    "lastCrawled": "2026-12-21",
+    "misses": 1
+  },
+  "https://technovation.org/": {
+    "contentHash": "bc8000e3c8fd84a58ed100ccea94f2f5cb3df799dfe1669ee47c0f3c20151dc0",
+    "lastCrawled": "2026-12-21",
+    "misses": 1
+  },
+  "https://onwie.ca/programs/go-eng-girl": {
+    "contentHash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
+    "lastCrawled": "2026-12-21"
+  },
+  "https://visionsofscience.ca/": {
+    "contentHash": "c4042157791f27db35aaeb7cbc7c505a15cadf85c709816b11c90816609560ad",
+    "lastCrawled": "2026-12-21",
+    "misses": 1
+  },
+  "https://cheminst.ca/programs/chemistry-olympiad": {
+    "contentHash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
+    "lastCrawled": "2026-12-21",
+    "programId": "canadian-chemistry-olympiad-national-exam"
+  }
+}
