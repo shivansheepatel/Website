@@ -1,0 +1,37 @@
+{
+  "https://shad.ca/": {
+    "contentHash": "cd89a5fc56e265c0459da2a19787800f8608e828904fce96a51e19f01f97bc8e",
+    "lastCrawled": "2026-12-28",
+    "programId": "shad-canada-summer-program"
+  },
+  "https://cemc.uwaterloo.ca/contests/computing.html": {
+    "contentHash": "5bbff64cce1f60519bd61935a20c8ad0b1a92b9d8ae69c19c9f1611f8694105d",
+    "lastCrawled": "2026-12-28",
+    "programId": "canadian-computing-competition-ccc"
+  },
+  "https://cemc.uwaterloo.ca/contests/euclid.html": {
+    "contentHash": "4d1717d091b2eec1dd0da4ee40e4b35175dc5774de5c3eed2b71303ef99ae8ca",
+    "lastCrawled": "2026-12-28",
+    "programId": "euclid-mathematics-contest"
+  },
+  "https://uwaterloo.ca/institute-for-quantum-computing/programs/qsys": {
+    "contentHash": "41da3aa965d103ff7d8645eb04be2ee10dd6577f1a182fc7bdefd9ee0af3ed68",
+    "lastCrawled": "2026-12-28",
+    "programId": "quantum-school-for-young-students-qsys"
+  },
+  "https://technovation.org/": {
+    "contentHash": "bc8000e3c8fd84a58ed100ccea94f2f5cb3df799dfe1669ee47c0f3c20151dc0",
+    "lastCrawled": "2026-12-28",
+    "misses": 1
+  },
+  "https://onwie.ca/programs/go-eng-girl": {
+    "contentHash": "f1dceb17a7e449a54915a91203cc89b9400979a3ffb6539e6d031403140da5e4",
+    "lastCrawled": "2026-12-28",
+    "programId": "go-eng-girl"
+  },
+  "https://visionsofscience.ca/": {
+    "contentHash": "c4042157791f27db35aaeb7cbc7c505a15cadf85c709816b11c90816609560ad",
+    "lastCrawled": "2026-12-28",
+    "misses": 1
+  }
+}
